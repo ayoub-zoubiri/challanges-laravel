@@ -7,10 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Post extends Model
 {
-    use HasFactory;
-      protected $fillable = [
-        'title',
-        'content',
-        'status',
-    ];
+  use HasFactory;
+  protected $fillable = ['title','Content','status'];
+  protected $table = "posts" ;
 }
